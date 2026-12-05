@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "midnight",
+  "name": "Midnight",
+  "colours": {
+    "mode": "follow",
+    "accent": [
+      110,
+      168,
+      255
+    ],
+    "text": [
+      232,
+      238,
+      255
+    ],
+    "textMuted": [
+      204,
+      212,
+      236
+    ],
+    "glassTint": [
+      14,
+      26,
+      51
+    ],
+    "edge": null,
+    "lyricActive": [
+      244,
+      247,
+      255
+    ],
+    "lyricIdle": [
+      168,
+      180,
+      212
+    ],
+    "visualizer": [
+      110,
+      168,
+      255
+    ]
+  },
+  "glass": {
+    "style": "liquid",
+    "opacity": 1,
+    "blur": 1,
+    "tint": 0.5,
+    "shine": 1,
+    "edges": "glass"
+  },
+  "background": {
+    "kind": "artwork",
+    "dim": 0.45
+  },
+  "particles": {
+    "kind": "stars",
+    "density": 1,
+    "speed": 0.5,
+    "colour": "accent"
+  },
+  "frame": "plain",
+  "corners": 0.5,
+  "fonts": {
+    "ui": "manrope",
+    "display": "bricolage",
+    "lyrics": "bricolage"
+  },
+  "clockStyle": "outline",
+  "greyscale": {
+    "covers": false,
+    "video": false,
+    "background": false
+  },
+  "miniPlayer": "follow"
+}

@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "id": "monochrome-noir",
+  "name": "Monochrome Noir",
+  "colours": {
+    "mode": "locked",
+    "accent": [
+      255,
+      255,
+      255
+    ],
+    "text": [
+      242,
+      242,
+      242
+    ],
+    "textMuted": [
+      217,
+      217,
+      217
+    ],
+    "glassTint": [
+      17,
+      17,
+      17
+    ],
+    "edge": null,
+    "lyricActive": [
+      255,
+      255,
+      255
+    ],
+    "lyricIdle": [
+      180,
+      180,
+      180
+    ],
+    "visualizer": [
+      255,
+      255,
+      255
+    ]
+  },
+  "glass": {
+    "style": "liquid",
+    "opacity": 1,
+    "blur": 1,
+    "tint": 0.3,
+    "shine": 1,
+    "edges": "glass"
+  },
+  "background": {
+    "kind": "solid",
+    "solid": [
+      11,
+      11,
+      11
+    ],
+    "dim": 0.2
+  },
+  "particles": {
+    "kind": "none",
+    "density": 1,
+    "speed": 0.5,
+    "colour": "accent"
+  },
+  "frame": "plain",
+  "corners": 0.35,
+  "fonts": {
+    "ui": "manrope",
+    "display": "antonio",
+    "lyrics": "bricolage"
+  },
+  "clockStyle": "outline",
+  "greyscale": {
+    "covers": true,
+    "video": true,
+    "background": true
+  },
+  "miniPlayer": "follow"
+}

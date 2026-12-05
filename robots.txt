@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aeiousy.github.io/Aether/sitemap.xml

@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "id": "sakura",
+  "name": "Sakura",
+  "colours": {
+    "mode": "locked",
+    "accent": [
+      255,
+      158,
+      181
+    ],
+    "text": [
+      255,
+      244,
+      247
+    ],
+    "textMuted": [
+      242,
+      217,
+      225
+    ],
+    "glassTint": [
+      58,
+      31,
+      42
+    ],
+    "edge": null,
+    "lyricActive": [
+      255,
+      244,
+      247
+    ],
+    "lyricIdle": [
+      215,
+      170,
+      185
+    ],
+    "visualizer": [
+      255,
+      158,
+      181
+    ]
+  },
+  "glass": {
+    "style": "liquid",
+    "opacity": 1,
+    "blur": 1,
+    "tint": 0.5,
+    "shine": 1,
+    "edges": "glass"
+  },
+  "background": {
+    "kind": "scene",
+    "scene": "violet",
+    "dim": 0.35
+  },
+  "particles": {
+    "kind": "petals",
+    "density": 2,
+    "speed": 0.5,
+    "colour": [
+      255,
+      196,
+      214
+    ]
+  },
+  "frame": "lace",
+  "corners": 0.7,
+  "fonts": {
+    "ui": "manrope",
+    "display": "instrument-serif",
+    "lyrics": "bricolage"
+  },
+  "clockStyle": "minimal",
+  "greyscale": {
+    "covers": false,
+    "video": false,
+    "background": false
+  },
+  "miniPlayer": "follow"
+}
